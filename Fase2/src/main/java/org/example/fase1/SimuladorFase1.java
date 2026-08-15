@@ -1,16 +1,13 @@
-package org.example;
+package org.example.fase1;
 
-import java.io.BufferedReader;
-import java.io.File;
-import java.io.FileReader;
-import java.io.IOException;
-import java.util.*;
+import java.util.LinkedList;
+import java.util.Queue;
+import java.util.Stack;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class Main {
-    public static void main(String[] args) {
 
+public class SimuladorFase1 {
+
+    public void ejecutar() {
         try {
 
             // 1. Crear
@@ -97,8 +94,5 @@ public class Main {
         }
 
     }
-
-
-
 
 }
